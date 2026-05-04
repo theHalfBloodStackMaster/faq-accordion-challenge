@@ -1,0 +1,112 @@
+@font-face {
+    font-family: 'Work Sans';
+    src: url(./assets/fonts/WorkSans-Italic-VariableFont_wght.ttf) format('trueType');
+    font-style: normal;
+    font-weight: 400, 600, 700;
+}
+
+body{
+    background-image: url(./assets/images/background-pattern-desktop.svg);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+    background-color: hsl(275, 100%, 97%);
+    font-family: 'Work Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card{
+    background-color: hsl(0, 100%, 100%);
+    border-radius: 2vw;
+    padding: 10%;
+    max-width: 600px;
+    box-shadow: 0 32px 56px hsla(292, 42%, 14%, 0.1);
+}
+
+.faq-item {
+  border-top: 1px solid hsl(275, 100%, 90%);
+  padding: 20px 0;
+}
+
+.faq-item:first-of-type{
+    border-top: none;
+}
+
+
+h1{
+    color: hsl(292, 42%, 14%);
+    display: flex;
+    align-items: center;
+    gap: 21px;
+}
+
+h1 img{
+    width: 32px;
+    height: 32px;
+}
+
+.questions{
+    color: hsl(292, 42%, 14%);
+    font-weight: 600;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: inherit;
+    font-size: 1.125rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+}
+
+.questions:first-child{
+     border-top: none;
+}
+
+.questions:hover{
+    color: hsl(281, 83%, 54%);
+}
+
+.questions:focus-visible{
+    outline: 2px solid hsl(281, 83%, 54%);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.answers{
+    color: hsl(292, 16%, 49%);
+    display: none;
+    margin: 16px 0 0 0;
+}
+
+.faq-item.open .answers{
+    display: block;
+}
+
+@media (max-width: 600px){
+    body{
+        background-image: url('./assets/images/background-pattern-mobile.svg');
+        align-items: flex-start;
+        padding: 24px;
+    }
+
+    .card{
+        padding: 24px;
+    }
+
+    h1{
+        font-size: 2rem;
+        gap: 16px;
+    }
+
+    h1 img{
+        width: 24px;
+        height: 24px;
+    }
+}
